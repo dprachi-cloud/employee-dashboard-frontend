@@ -1,0 +1,57 @@
+/* Full page center */
+.center-form {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg, #e3f2fd, #ffffff);
+  padding: 20px;
+}
+
+/* Card-style form container */
+.center-form form {
+  width: 100%;
+  max-width: 500px;
+  background: #ffffff;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Heading */
+.center-form h1 {
+  margin-bottom: 20px;
+  font-weight: 600;
+  color: #0d6efd;
+  text-align: center;
+}
+
+/* Space between inputs */
+.center-form .form-control {
+  margin-bottom: 15px;
+  border-radius: 8px;
+  padding: 10px;
+  font-size: 14px;
+}
+
+/* Input focus effect */
+.center-form .form-control:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.2);
+}
+
+/* Button styling */
+.center-form button {
+  margin-top: 10px;
+  padding: 10px;
+  font-weight: 500;
+  border-radius: 8px;
+  transition: 0.3s ease;
+}
+
+/* Button hover effect */
+.center-form button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(13, 110, 253, 0.3);
+}

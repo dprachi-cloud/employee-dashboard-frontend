@@ -1,0 +1,68 @@
+.navbar {
+  white-space: nowrap;
+}
+
+
+
+/*  Navbar container */
+.navbar {
+  padding: 14px 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Brand title */
+.navbar-brand {
+  font-size: 20px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  transition: all 0.3s ease-in-out;
+}
+
+.navbar-brand:hover {
+  transform: scale(1.05);
+}
+
+/* Navigation links */
+.nav-link {
+  margin-left: 20px;
+  font-size: 16px;
+  font-weight: 500;
+  position: relative;
+  transition: all 0.3s ease-in-out;
+}
+
+/* Hover underline animation */
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  background-color: rgb(31, 31, 151);
+  bottom: -5px;
+  left: 0;
+  transition: width 0.3s ease-in-out;
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+/* Hover effect */
+.nav-link:hover {
+  transform: translateY(-2px);
+  color: #f8f9fa !important;
+}
+
+
+/* Make navbar responsive spacing */
+@media (max-width: 768px) {
+  .nav-link {
+    margin-left: 0;
+    padding: 10px 0;
+  }
+
+  .navbar-brand {
+    font-size: 16px;
+  }
+}
+ 
